@@ -1,38 +1,38 @@
 {
  "v": 2,
- "generated": "01/12/2026 16:56 (giờ VN)",
- "at": "2026-12-01T09:56:29.825Z",
+ "generated": "02/12/2026 16:56 (giờ VN)",
+ "at": "2026-12-02T09:56:35.772Z",
  "agents": 8,
- "latestDate": "2026-12-01",
+ "latestDate": "2026-12-02",
  "latest": {
-  "finance": "2026-12-01",
-  "ai": "2026-12-01",
-  "funds": "2026-12-01",
-  "ip": "2026-12-01",
-  "smb": "2026-11-30",
+  "finance": "2026-12-02",
+  "ai": "2026-12-02",
+  "funds": "2026-12-02",
+  "ip": "2026-12-02",
+  "smb": "2026-12-02",
   "edu": "2026-11-24",
   "hotel": "2026-11-24",
   "agri": "2026-11-24"
  },
  "counts": {
   "finance": {
-   "briefs": 7,
-   "radar": 3
+   "briefs": 8,
+   "radar": 4
   },
   "ai": {
-   "briefs": 8,
+   "briefs": 9,
    "radar": 3
   },
   "funds": {
-   "briefs": 8,
-   "radar": 0
-  },
-  "ip": {
    "briefs": 9,
    "radar": 0
   },
+  "ip": {
+   "briefs": 10,
+   "radar": 0
+  },
   "smb": {
-   "briefs": 7,
+   "briefs": 8,
    "radar": 0
   },
   "edu": {
