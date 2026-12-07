@@ -1,42 +1,42 @@
 {
  "v": 2,
- "generated": "06/12/2026 16:56 (giờ VN)",
- "at": "2026-12-06T09:56:05.695Z",
+ "generated": "07/12/2026 16:08 (giờ VN)",
+ "at": "2026-12-07T09:08:28.423Z",
  "agents": 8,
- "latestDate": "2026-12-03",
+ "latestDate": "2026-12-07",
  "latest": {
-  "finance": "2026-12-03",
-  "ai": "2026-12-03",
-  "funds": "2026-12-03",
-  "ip": "2026-12-03",
-  "smb": "2026-12-03",
-  "edu": "2026-12-03",
+  "finance": "2026-12-07",
+  "ai": "2026-12-07",
+  "funds": "2026-12-07",
+  "ip": "2026-12-07",
+  "smb": "2026-12-07",
+  "edu": "2026-12-07",
   "hotel": "2026-12-03",
   "agri": "2026-11-24"
  },
  "counts": {
   "finance": {
-   "briefs": 9,
-   "radar": 5
+   "briefs": 10,
+   "radar": 3
   },
   "ai": {
-   "briefs": 10,
+   "briefs": 11,
    "radar": 4
   },
   "funds": {
-   "briefs": 10,
-   "radar": 0
-  },
-  "ip": {
    "briefs": 11,
    "radar": 0
   },
+  "ip": {
+   "briefs": 12,
+   "radar": 0
+  },
   "smb": {
-   "briefs": 9,
+   "briefs": 10,
    "radar": 0
   },
   "edu": {
-   "briefs": 5,
+   "briefs": 6,
    "radar": 0
   },
   "hotel": {
@@ -45,7 +45,7 @@
   },
   "agri": {
    "briefs": 4,
-   "radar": 4
+   "radar": 2
   }
  }
 }
