@@ -1,12 +1,12 @@
 {
  "v": 2,
- "generated": "14/12/2026 14:05 (giờ VN)",
- "at": "2026-12-14T07:05:32.626Z",
+ "generated": "19/12/2026 15:45 (giờ VN)",
+ "at": "2026-12-19T08:45:24.729Z",
  "agents": 8,
- "latestDate": "2026-12-14",
+ "latestDate": "2026-12-18",
  "latest": {
-  "finance": "2026-12-14",
-  "ai": "2026-12-14",
+  "finance": "2026-12-18",
+  "ai": "2026-12-18",
   "funds": "2026-12-14",
   "ip": "2026-12-14",
   "smb": "2026-12-14",
@@ -16,12 +16,12 @@
  },
  "counts": {
   "finance": {
-   "briefs": 13,
+   "briefs": 14,
    "radar": 4
   },
   "ai": {
    "briefs": 14,
-   "radar": 4
+   "radar": 5
   },
   "funds": {
    "briefs": 14,
@@ -33,7 +33,7 @@
   },
   "smb": {
    "briefs": 13,
-   "radar": 0
+   "radar": 1
   },
   "edu": {
    "briefs": 9,
@@ -45,7 +45,7 @@
   },
   "agri": {
    "briefs": 5,
-   "radar": 0
+   "radar": 1
   }
  }
 }
