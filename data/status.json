@@ -1,11 +1,11 @@
 {
  "v": 2,
- "generated": "25/12/2026 19:46 (giờ VN)",
- "at": "2026-12-25T12:46:54.634Z",
+ "generated": "28/12/2026 13:07 (giờ VN)",
+ "at": "2026-12-28T06:07:45.254Z",
  "agents": 8,
- "latestDate": "2026-12-25",
+ "latestDate": "2026-12-28",
  "latest": {
-  "finance": "2026-12-25",
+  "finance": "2026-12-28",
   "ai": "2026-12-25",
   "funds": "2026-12-25",
   "ip": "2026-12-25",
@@ -17,11 +17,11 @@
  "counts": {
   "finance": {
    "briefs": 14,
-   "radar": 4
+   "radar": 5
   },
   "ai": {
    "briefs": 14,
-   "radar": 3
+   "radar": 2
   },
   "funds": {
    "briefs": 14,
